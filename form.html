@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulář</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Kontaktní formulář</h1>
+
+<form action="insert.php" method="post">
+    <label>Jméno:</label>
+    <input type="text" name="jmeno" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Oblíbená barva:</label>
+    <select name="barva">
+        <option value="červená">Červená</option>
+        <option value="modrá">Modrá</option>
+        <option value="zelená">Zelená</option>
+    </select>
+
+    <button type="submit">Odeslat</button>
+</form>
+
+</body>
+</html>
